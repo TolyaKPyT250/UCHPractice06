@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СвойКадр — сервис подбора персонала для малого бизнеса</title>
+    <!-- Подключение шрифта Inter из Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="Resources/WithoutText/logo200.png">
+</head>
+<body>
+
+    <!-- Шапка сайта (Header) -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <img src="Resources/WithoutText/logo200.png" alt="Логотип СвойКадр" class="logo-img">
+                <span class="logo-text">Свой<span class="text-teal">Ка</span><span class="text-coral">др</span></span>
+            </a>
+
+            <nav class="nav">
+                <a href="#services" class="nav-link">Услуги</a>
+                <a href="#how-it-works" class="nav-link">Как это работает</a>
+                <a href="#pricing" class="nav-link">Тарифы</a>
+                <a href="#contacts" class="nav-link">Контакты</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#" class="btn btn-outline">Войти</a>
+                <a href="#" class="btn btn-coral">Разместить вакансию</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главный баннер (Hero Section) -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Для малого и среднего бизнеса</span>
+                <h1 class="hero-title">Находим «своих» людей для вашей команды за 3 дня</h1>
+                <p class="hero-subtitle">
+                    Умный сервис подбора персонала без сложных HR-процессов. 
+                    Только проверенные кандидаты, готовые выйти на работу уже завтра.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#pricing" class="btn btn-coral btn-lg">Подобрать сотрудника</a>
+                    <a href="#how-it-works" class="btn btn-teal-outline btn-lg">Узнать подробнее</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">3 500+</span>
+                        <span class="stat-label">закрытых вакансий</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">92%</span>
+                        <span class="stat-label">проходят испытательный</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">24 ч</span>
+                        <span class="stat-label">до первых откликов</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <!-- Замените hero-bg.jpg на свою картинку в папке Resources -->
+                <img src="Resources/hero-bg.jpeg" alt="Команда специалистов" class="hero-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок услуг (Services) -->
+    <section id="services" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Кого мы помогаем найти</h2>
+                <p class="section-subtitle">Закрываем ключевые позиции для магазинов, кафе, офисов и сферы услуг</p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon bg-navy-soft">🛍️</div>
+                    <h3 class="card-title">Продажи и розница</h3>
+                    <p class="card-text">Продавцы-консультанты, кассиры, администраторы торгового зала и менеджеры по продажам.</p>
+                    <span class="card-tag">От 1 дня</span>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon bg-teal-soft">☕</div>
+                    <h3 class="card-title">Общепит и сервис</h3>
+                    <p class="card-text">Бариста, официанты, повара, курьеры, мастера салонов красоты и хостес.</p>
+                    <span class="card-tag">От 2 дней</span>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon bg-coral-soft">💻</div>
+                    <h3 class="card-title">Офис и бэк-офис</h3>
+                    <p class="card-text">Бухгалтеры, бизнес-ассистенты, операторы колл-центра, SMM-специалисты и логисты.</p>
+                    <span class="card-tag">От 3 дней</span>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon bg-mint-soft">🔧</div>
+                    <h3 class="card-title">Линейный персонал</h3>
+                    <p class="card-text">Работники склада, водители, экспедиторы, техники и специалисты по ремонту.</p>
+                    <span class="card-tag">От 1 дня</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Дополнительный контент-блок: Как это работает -->
+    <section id="how-it-works" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Как работает «СвойКадр»</h2>
+                <p class="section-subtitle">Три простых шага от заявки до выхода нового сотрудника</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <h3 class="step-title">Опишите задачу</h3>
+                    <p class="step-text">Заполните короткую анкету на 2 минуты: должность, график, зарплата и ключевые требования.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <h3 class="step-title">Получите подборку</h3>
+                    <p class="step-text">Наши алгоритмы и HR-эксперты отберут 5–10 лучших кандидатов, прошедших первичное собеседование.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <h3 class="step-title">Выберите «своего»</h3>
+                    <p class="step-text">Проведите финальное интервью и пригласите лучшего кандидата на работу с гарантией замены.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок призыва к действию (CTA / Тарифы) -->
+    <section id="pricing" class="cta-section">
+        <div class="container cta-container">
+            <div class="cta-content">
+                <h2 class="cta-title">Готовы усилить свою команду?</h2>
+                <p class="cta-text">Разместите первую вакансию бесплатно и получите первые резюме уже сегодня.</p>
+            </div>
+            <div class="cta-action">
+                <a href="#" class="btn btn-coral btn-lg">Начать подбор бесплатно</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал сайта (Footer) -->
+    <footer id="contacts" class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <a href="#" class="logo footer-logo">
+                    <img src="Resources/WithoutText/logo200.png" alt="СвойКадр" class="logo-img">
+                    <span class="logo-text text-white">Свой<span class="text-teal">Ка</span><span class="text-coral">др</span></span>
+                </a>
+                <p class="footer-desc">
+                    Современный сервис быстрого и точного подбора персонала для малого и среднего бизнеса.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">Разделы</h4>
+                <ul class="footer-links">
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#how-it-works">Как это работает</a></li>
+                    <li><a href="#pricing">Тарифы</a></li>
+                    <li><a href="#">База кандидатов</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">Контакты</h4>
+                <ul class="footer-contacts">
+                    <li>📞 +7 (495) 123-45-67</li>
+                    <li>✉️ hello@svoykadr.ru</li>
+                    <li>📍 г. Москва, ул. Деловой центр, д. 12</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2026 ООО «СвойКадр». Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
