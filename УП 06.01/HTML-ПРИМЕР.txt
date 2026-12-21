@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гранд Оазис - Отель у моря для идеального отдыха</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 40px 0 100px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .logo {
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+        
+        .logo span {
+            color: #ffd700;
+        }
+        
+        .tagline {
+            font-size: 18px;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+        
+        .hero {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: #ffd700;
+            color: #333;
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+        }
+        
+        .btn:hover {
+            background-color: #ffed4e;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 215, 0, 0.4);
+        }
+        
+        /* Main Content Styles */
+        .content-section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 60px;
+            color: #2c3e50;
+            position: relative;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background-color: #ffd700;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        /* Amenities Styles */
+        .amenities {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        
+        .amenity-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            width: 300px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .amenity-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .amenity-icon {
+            font-size: 40px;
+            color: #ffd700;
+            margin-bottom: 20px;
+        }
+        
+        .amenity-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+        
+        .amenity-card ul {
+            list-style-type: none;
+        }
+        
+        .amenity-card li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            padding-left: 25px;
+        }
+        
+        .amenity-card li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #27ae60;
+            font-weight: bold;
+        }
+        
+        /* Special Offer Styles */
+        .special-offer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 80px 0;
+        }
+        
+        .special-offer .section-title {
+            color: white;
+        }
+        
+        .offer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+        
+        .offer-details {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .offer-details h3 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #ffd700;
+        }
+        
+        .contact-info {
+            margin-top: 30px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+        
+        .contact-icon {
+            font-size: 24px;
+            color: #ffd700;
+            margin-right: 15px;
+            width: 30px;
+        }
+        
+        .address {
+            font-style: normal;
+            line-height: 1.8;
+            margin-top: 20px;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+        }
+        
+        /* Footer Styles */
+        footer {
+            background-color: #1a252f;
+            color: #bdc3c7;
+            padding: 30px 0;
+            text-align: center;
+        }
+        
+        .copyright {
+            font-size: 16px;
+            margin-top: 20px;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .hero p {
+                font-size: 18px;
+            }
+            
+            .section-title {
+                font-size: 28px;
+            }
+            
+            .amenity-card {
+                width: 100%;
+                max-width: 400px;
+            }
+            
+            .offer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="logo">Гранд<span> Оазис</span></div>
+            <div class="tagline">Номера • Территория • Мероприятия и Акции</div>
+            
+            <div class="hero">
+                <h1>Отель у моря для идеального отдыха</h1>
+                <p>Всеобъемлющий отдых под открытым небом, шаг до моря, возможность полного расслабления.</p>
+                <a href="#" class="btn">Забронировать сейчас</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Amenities Section -->
+    <section class="content-section">
+        <div class="container">
+            <h2 class="section-title">Наши удобства</h2>
+            
+            <div class="amenities">
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Отзывы гостей</h3>
+                    <ul>
+                        <li>Для нас каждый гость – это важная часть нашей истории</li>
+                        <li>Уютные номера с видом на море для каждого</li>
+                        <li>Незабываемый отдых для всей семьи</li>
+                    </ul>
+                </div>
+                
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>Премиум сервис</h3>
+                    <ul>
+                        <li>Круглосуточное обслуживание номеров</li>
+                        <li>Ресторан с авторской кухней</li>
+                        <li>SPA-центр и wellness-программы</li>
+                    </ul>
+                </div>
+                
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-umbrella-beach"></i>
+                    </div>
+                    <h3>Территория отеля</h3>
+                    <ul>
+                        <li>Собственный песчаный пляж</li>
+                        <li>Бассейны для взрослых и детей</li>
+                        <li>Развлекательные программы и экскурсии</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offer Section -->
+    <section class="special-offer">
+        <div class="container">
+            <h2 class="section-title">Специальное предложение</h2>
+            
+            <div class="offer-content">
+                <div class="offer-details">
+                    <h3>Номера • Территория • Мероприятия и Акции</h3>
+                    <p>Успейте забронировать отпуск по специальной цене! Только до конца месяца скидка 20% на все номера и дополнительные услуги.</p>
+                    
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>+7 999 403 374</div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>masterinfo@grandoasis.com</div>
+                        </div>
+                    </div>
+                    
+                    <div class="address">
+                        <p>Россия, Краснодарский край, город-курорт Сочи,<br> ул. Приморская, 25, отель "Гранд Оазис"</p>
+                    </div>
+                </div>
+                
+                <div>
+                    <a href="#" class="btn">Узнать подробности</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="logo">Гранд<span> Оазис</span></div>
+            <div class="tagline">Отель у моря для идеального отдыха</div>
+            <div class="copyright">
+                &copy; 2023 Отель "Гранд Оазис". Все права защищены.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
