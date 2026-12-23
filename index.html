@@ -1,151 +1,68 @@
-<!DOCTYPE html>
-<html lang="ru">
+
+    <!DOCTYPE html>
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>СвойКадр - подбор персонала</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
 </head>
-<body id="top">
-    <header>
-        <div class="container header-content">
-            <a class="logo" href="#top"><img src="data:image/png;base64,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" alt=""><span>СвойКадр</span></a>
-            <nav>
-                <a href="#services">Услуги</a>
-                <a href="#about">О нас</a>
-                <a href="#steps">Как работаем</a>
-                <a href="#contacts">Контакты</a>
-            </nav>
-        </div>
-    </header>
-
-    <main>
-        <section class="main-section">
-            <div class="container main-content">
-                <div class="main-text">
-                    <h1>Поможем найти сотрудников для вашего бизнеса</h1>
-                    <p>Сервис «СвойКадр» помогает небольшим компаниям искать подходящих работников.</p>
-                    <a class="button" href="#request">Оставить заявку</a>
-                </div>
-                <div class="main-image">
-                    <img src="Resources/hero-bg.jpeg" alt="Люди работают в команде">
-                </div>
-            </div>
-        </section>
-
-        <section class="section" id="services">
-            <div class="container">
-                <h2>Кого мы помогаем найти</h2>
-                <p class="section-description">Подбираем сотрудников для разных направлений бизнеса.</p>
-                <div class="cards">
-                    <div class="card">
-                        <h3>Продажи и магазины</h3>
-                        <p>Продавцы, кассиры и менеджеры по продажам.</p>
-                    </div>
-                    <div class="card">
-                        <h3>Кафе и рестораны</h3>
-                        <p>Повара, официанты, бариста и курьеры.</p>
-                    </div>
-                    <div class="card">
-                        <h3>Офисная работа</h3>
-                        <p>Бухгалтеры, помощники и офисные сотрудники.</p>
-                    </div>
-                    <div class="card">
-                        <h3>Другие специалисты</h3>
-                        <p>Работники склада, водители и технический персонал.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="steps-section" id="steps">
-            <div class="container">
-                <h2>Как проходит подбор</h2>
-                <div class="steps">
-                    <div class="step">
-                        <h3>1. Заявка</h3>
-                        <p>Вы рассказываете, какой сотрудник вам нужен.</p>
-                    </div>
-                    <div class="step">
-                        <h3>2. Поиск</h3>
-                        <p>Мы ищем людей, которые подходят под ваши требования.</p>
-                    </div>
-                    <div class="step">
-                        <h3>3. Выбор</h3>
-                        <p>Вы знакомитесь с кандидатами и выбираете подходящего.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="section" id="about">
-            <div class="container">
-                <h2>Почему выбирают «СвойКадр»</h2>
-                <div class="about-box">
-                    <div>
-                        <h3>Экономия времени</h3>
-                        <p>Не нужно самостоятельно просматривать большое количество резюме.</p>
-                    </div>
-                    <div>
-                        <h3>Понятный процесс</h3>
-                        <p>Все основные этапы подбора заранее известны работодателю.</p>
-                    </div>
-                    <div>
-                        <h3>Подбор под задачу</h3>
-                        <p>Учитываются требования компании и особенности вакансии.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="request-section" id="request">
-            <div class="container request-content">
-                <div>
-                    <h2>Оставить заявку</h2>
-                    <p>Заполните форму, чтобы указать, какой сотрудник вам нужен.</p>
-                </div>
-                <form id="request-form">
-                    <label for="company">Ваше имя или компания</label>
-                    <input type="text" id="company" required>
-                    <label for="email">Электронная почта</label>
-                    <input type="email" id="email" required>
-                    <label for="position">Кого нужно найти?</label>
-                    <select id="position" required>
-                        <option value="">Выберите вариант</option>
-                        <option>Продажи и магазины</option>
-                        <option>Кафе и рестораны</option>
-                        <option>Офисная работа</option>
-                        <option>Другие специалисты</option>
-                    </select>
-                    <label for="comment">Комментарий</label>
-                    <textarea id="comment" rows="4"></textarea>
-                    <button type="submit" class="button">Отправить</button>
-                    <p id="form-message"></p>
-                    <p class="small-text">Это учебная форма. Данные никуда не отправляются.</p>
-                </form>
-            </div>
-        </section>
-    </main>
-
-    <footer id="contacts">
-        <div class="container footer-content">
-            <div>
-                <a class="logo" href="#top"><img src="data:image/png;base64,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" alt=""><span>СвойКадр</span></a>
-                <p>Сервис подбора персонала для малого бизнеса.</p>
-            </div>
-            <div>
-                <h3>Разделы сайта</h3>
-                <p><a href="#services">Услуги</a></p>
-                <p><a href="#about">О нас</a></p>
-                <p><a href="#request">Оставить заявку</a></p>
-            </div>
-            <div>
-                <h3>Контакты</h3>
-                <p>Для связи используйте форму на сайте.</p>
-            </div>
-        </div>
-        <div class="copyright">Учебный проект «СвойКадр», 2026</div>
-    </footer>
+<body>
+<div class="imported-HTML" ><div class="top" ><header class="header" ><div class="container" ><div class="logo" ><img class="img" src="Resources/WithoutText/logo512.png" />
+<div class="span" >СвойКадр</div></div>
+<div class="navigation" ><div class="link" >Услуги</div>
+<div class="text-wrapper" >О нас</div>
+<div class="div" >Как работаем</div>
+<div class="link-2" >Контакты</div></div></div></header>
+<div class="main-content" ><div class="main-section" ><div class="main-text-wrapper" ><div class="main-text" ><div class="heading" >Поможем найти<br/>сотрудников для вашего<br/>бизнеса</div>
+<p class="p" >Сервис «СвойКадр» помогает небольшим компаниям искать подходящих работников.</p>
+<div class="button" ><div class="text-wrapper-2" >Оставить заявку</div></div></div></div></div>
+<div class="services" ><div class="container-2" ><div class="heading-2" >Кого мы помогаем найти</div>
+<p class="section-description" >Подбираем сотрудников для разных направлений бизнеса.</p>
+<div class="cards" ><div class="card" ><div class="heading-3" >Продажи и магазины</div>
+<p class="p-2" >Продавцы, кассиры и менеджеры по продажам.</p></div>
+<div class="card" ><div class="heading-3" >Кафе и рестораны</div>
+<p class="p-2" >Повара, официанты, бариста и курьеры.</p></div>
+<div class="card" ><div class="heading-3" >Офисная работа</div>
+<p class="p-2" >Бухгалтеры, помощники и офисные сотрудники.</p></div>
+<div class="card" ><div class="heading-3" >Другие специалисты</div>
+<p class="p-3" >Работники склада, водители и технический персонал.</p></div></div></div></div>
+<div class="steps" ><div class="container-3" ><div class="heading-4" >Как проходит подбор</div>
+<div class="div-2" ><div class="step" ><div class="heading-5" >1. Заявка</div>
+<p class="p-4" >Вы рассказываете, какой сотрудник вам нужен.</p></div>
+<div class="step-2" ><div class="heading-6" >2. Поиск</div>
+<p class="p-5" >Мы ищем людей, которые подходят под ваши требования.</p></div>
+<div class="step-2" ><div class="heading-6" >3. Выбор</div>
+<p class="p-5" >Вы знакомитесь с кандидатами и выбираете подходящего.</p></div></div></div></div>
+<div class="about" ><div class="container-4" ><div class="heading-2" >Почему выбирают «СвойКадр»</div>
+<div class="div-2" ><div class="div-3" ><div class="heading-7" >Экономия времени</div>
+<p class="p-6" >Не нужно самостоятельно просматривать большое количество резюме.</p></div>
+<div class="div-4" ><div class="heading-8" >Понятный процесс</div>
+<p class="p-7" >Все основные этапы подбора заранее известны работодателю.</p></div>
+<div class="div-4" ><div class="heading-8" >Подбор под задачу</div>
+<p class="p-7" >Учитываются требования компании и особенности вакансии.</p></div></div></div></div>
+<div class="request" ><div class="container-5" ><div class="div-5" ><div class="heading-9" >Оставить заявку</div>
+<p class="p-8" >Заполните форму, чтобы указать, какой сотрудник вам нужен.</p></div>
+<div class="request-form" ><div class="label" >Ваше имя или компания</div>
+<div class="div-6" ></div>
+<div class="label-2" >Электронная почта</div>
+<div class="div-6" ></div>
+<div class="label-2" >Кого нужно найти?</div>
+<div class="position" ></div>
+<div class="label-2" >Комментарий</div>
+<div class="comment" ></div>
+<button class="div-wrapper" ><div class="text-wrapper-3" >Отправить</div></button>
+<p class="small-text" >Это учебная форма. Данные никуда не отправляются.</p></div></div></div></div>
+<div class="contacts" ><div class="container-6" ><div class="div-7" ><div class="logo-2" ><div class="span-2" >СвойКадр</div>
+<div class="rectangle" ></div>
+<img class="img-2" src="Resources/WithoutText/logo512.png" /></div>
+<p class="p-9" >Сервис подбора персонала для малого бизнеса.</p></div>
+<div class="div-8" ><div class="heading-10" >Разделы сайта</div>
+<div class="p-10" >Услуги</div>
+<div class="p-11" >О нас</div>
+<div class="p-11" >Оставить заявку</div></div>
+<div class="div-9" ><div class="heading-11" >Контакты</div>
+<p class="p-12" >Для связи используйте форму на сайте.</p></div></div>
+<div class="copyright" ><div class="text-wrapper-4" >Учебный проект «СвойКадр», 2026</div></div></div></div></div>
 </body>
 </html>
