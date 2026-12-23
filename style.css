@@ -803,3 +803,53 @@
   line-height: 19.5px;
   white-space: nowrap;
 }
+
+
+/* Небольшие настройки для настоящих полей формы */
+.imported-HTML input.div-6,
+.imported-HTML select.position,
+.imported-HTML textarea.comment {
+  box-sizing: border-box;
+  padding: 8px 10px;
+  font-family: "42dot Sans-Regular", Helvetica;
+  font-size: 14px;
+  color: #333333;
+}
+
+.imported-HTML select.position {
+  background-image: none;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+}
+
+.imported-HTML textarea.comment {
+  resize: vertical;
+}
+
+.imported-HTML .button {
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.imported-HTML .navigation a,
+.imported-HTML .div-8 a {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.imported-HTML .div-wrapper {
+  cursor: pointer;
+  border: 0;
+  align-items: center;
+  justify-content: center;
+}
+
+.imported-HTML .div-wrapper .text-wrapper-3 {
+  margin: 0;
+}
+
+.imported-HTML #form-message {
+  min-height: 18px;
+}
